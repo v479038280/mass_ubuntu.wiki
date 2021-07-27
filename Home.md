@@ -1,1 +1,1 @@
-Welcome to the mass_ubuntu wiki!
+Welcome to the mass wiki!
